@@ -31,7 +31,7 @@
 <a href="https://github.com/KrishanthG/PharmaPulse-Pro"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-pharmapulse-dark.svg?v=c0aa44e3"><img src="./cards/project-pharmapulse-light.svg?v=69ace81c" width="49%" alt="PharmaPulse Pro, a Java Swing pharmacy management and billing application."></picture></a>
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg?v=4685f301"><img src="./cards/activity-light.svg?v=493b3a0d" width="100%" alt="GitHub contribution activity card; live contribution data is loaded by GitHub Actions."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg?v=405f0de7"><img src="./cards/activity-light.svg?v=dd7974d0" width="100%" alt="GitHub contribution activity for Krishanth G: 69 contributions in the last year."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/kit-dark.svg?v=fd16f714"><img src="./cards/kit-light.svg?v=a3101838" width="100%" alt="Technical toolkit: AI and machine learning, backend, frontend, data and development tools."></picture>
 

@@ -1,0 +1,260 @@
+{
+  "login": "KrishanthG",
+  "name": "KRISHANTH G",
+  "file_no": "KG-2026",
+  "role": "FULL-STACK AI DEVELOPER · INDIC NLP RESEARCHER",
+  "location": "CHENNAI, INDIA",
+  "status": "OPEN TO OPPORTUNITIES",
+  "tagline": [
+    "I build intelligent systems",
+    "from research to real-world products."
+  ],
+  "summary": "Full-Stack AI Developer and Indic NLP Researcher working across Python engineering, AI/ML, retrieval-augmented generation, multilingual NLP and full-stack applications.",
+  "pipeline": [
+    "RESEARCH",
+    "ENGINEER",
+    "VALIDATE",
+    "SHIP"
+  ],
+  "stats": [
+    [
+      "100+",
+      "PROFESSIONAL CREDENTIALS"
+    ],
+    [
+      "4K+",
+      "COMBINED CHANNEL SUBSCRIBERS"
+    ],
+    [
+      "AI × SOFTWARE",
+      "ENGINEERING FOCUS"
+    ]
+  ],
+  "projects": [
+    {
+      "slug": "sanitizai",
+      "name": "SANITIZAI",
+      "status": "PUBLISHED",
+      "accent": "orange",
+      "desc": "Zero-dependency Python library and CLI for redacting PII and masking secrets in text.",
+      "stack": "Python · PyPI · CLI",
+      "url": "https://github.com/KrishanthG/SanitizAI",
+      "alt": "SanitizAI, a zero-dependency Python PII redaction and API secret masking library."
+    },
+    {
+      "slug": "skimterms",
+      "name": "SKIMTERMS.AI",
+      "status": "OPEN SOURCE",
+      "accent": "gold",
+      "desc": "Offline-first legal document assistant using local RAG, FAISS and Ollama.",
+      "stack": "FastAPI · FAISS · Ollama · RAG",
+      "url": "https://github.com/KrishanthG/SkimTerms.ai",
+      "alt": "SkimTerms.ai, a private local RAG assistant for understanding terms of service and privacy policies."
+    },
+    {
+      "slug": "tamil-mrc",
+      "name": "TAMIL MRC",
+      "status": "RESEARCH",
+      "accent": "ink",
+      "desc": "Tamil machine reading comprehension using multilingual transformer models.",
+      "stack": "MuRIL · XLM-R · NLP",
+      "url": "https://krishanthg.github.io/",
+      "alt": "Tamil machine reading comprehension research using MuRIL and multilingual transformers."
+    },
+    {
+      "slug": "pydatalab",
+      "name": "PYDATALAB",
+      "status": "PROJECT",
+      "accent": "gold",
+      "desc": "Python and data science experimentation workbench.",
+      "stack": "Python · Data Science",
+      "url": "https://krishanthg.github.io/",
+      "alt": "PyDataLab, a Python and data science experimentation workbench."
+    },
+    {
+      "slug": "kalvettu-ai",
+      "name": "KALVETTU AI",
+      "status": "PROJECT",
+      "accent": "orange",
+      "desc": "AI-assisted exploration of Tamil heritage and inscriptions.",
+      "stack": "AI · Tamil · Heritage",
+      "url": "https://krishanthg.github.io/",
+      "alt": "Kalvettu AI, an AI-assisted Tamil heritage and inscription exploration project."
+    },
+    {
+      "slug": "makemyqr",
+      "name": "MAKEMYQR",
+      "status": "PROJECT",
+      "accent": "ink",
+      "desc": "Lightweight, offline-ready progressive web app for QR code generation.",
+      "stack": "JavaScript · PWA · Web",
+      "url": "https://krishanthg.github.io/",
+      "alt": "MakeMyQR, an offline-ready progressive web app for generating QR codes."
+    },
+    {
+      "slug": "learnhub",
+      "name": "LEARNHUB",
+      "status": "PROJECT",
+      "accent": "gold",
+      "desc": "E-learning platform developed in association with Central Polytechnic College.",
+      "stack": "EdTech · Full Stack",
+      "url": "https://krishanthg.github.io/",
+      "alt": "LearnHub, an e-learning platform developed in association with Central Polytechnic College."
+    },
+    {
+      "slug": "wiseprice",
+      "name": "WISEPRICE",
+      "status": "PROJECT",
+      "accent": "orange",
+      "desc": "Smart product comparison and price intelligence web utility.",
+      "stack": "Web · Price Intelligence",
+      "url": "https://krishanthg.github.io/",
+      "alt": "WisePrice, a product comparison and price intelligence web utility."
+    },
+    {
+      "slug": "pharmapulse",
+      "name": "PHARMAPULSE PRO",
+      "status": "PROJECT",
+      "accent": "ink",
+      "desc": "Java Swing pharmacy management system with inventory and billing workflows.",
+      "stack": "Java · Swing · Desktop",
+      "url": "https://github.com/KrishanthG/PharmaPulse-Pro",
+      "alt": "PharmaPulse Pro, a Java Swing pharmacy management and billing application."
+    }
+  ],
+  "kit": [
+    [
+      "AI / ML",
+      [
+        "PyTorch",
+        "TensorFlow",
+        "Hugging Face",
+        "Transformers",
+        "MuRIL",
+        "RAG",
+        "Ollama"
+      ]
+    ],
+    [
+      "BACKEND",
+      [
+        "Python",
+        "FastAPI",
+        "Flask",
+        "REST APIs",
+        "Node.js"
+      ]
+    ],
+    [
+      "FRONTEND",
+      [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Next.js"
+      ]
+    ],
+    [
+      "DATA",
+      [
+        "MySQL",
+        "FAISS",
+        "SQLite",
+        "MongoDB",
+        "Data Science"
+      ]
+    ],
+    [
+      "TOOLS",
+      [
+        "Git",
+        "GitHub",
+        "Linux",
+        "Docker",
+        "Postman"
+      ]
+    ]
+  ],
+  "record": [
+    [
+      "ROLE",
+      "AI DEVELOPER INTERN",
+      [
+        "Navsar Engineering International",
+        "Singapore · Remote · Aug 2025 – May 2026"
+      ]
+    ],
+    [
+      "DEGREE",
+      "B.E. COMPUTER SCIENCE",
+      [
+        "M.N.M. Jain Engineering College",
+        "2026 – 2029"
+      ]
+    ],
+    [
+      "DEGREE",
+      "B.S. DATA SCIENCE",
+      [
+        "IIT Madras",
+        "2026 – 2030"
+      ]
+    ],
+    [
+      "EDUCATION",
+      "DIPLOMA IN COMPUTER TECHNOLOGY",
+      [
+        "Central Polytechnic College, Chennai",
+        "2023 – 2026 · Completed"
+      ]
+    ],
+    [
+      "PROGRAM",
+      "CODE IN PLACE 2026",
+      [
+        "Stanford University",
+        "Experienced Student Track"
+      ]
+    ]
+  ],
+  "links": [
+    {
+      "slug": "portfolio",
+      "label": "PORTFOLIO",
+      "url": "https://krishanthg.github.io/"
+    },
+    {
+      "slug": "linkedin",
+      "label": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/krishanth-g/"
+    },
+    {
+      "slug": "github",
+      "label": "GITHUB",
+      "url": "https://github.com/KrishanthG"
+    },
+    {
+      "slug": "pypi",
+      "label": "PYPI",
+      "url": "https://pypi.org/project/sanitizai/"
+    }
+  ],
+  "seo": {
+    "title": "Krishanth G | Full-Stack AI Developer & Indic NLP Researcher",
+    "description": "Krishanth G is a Full-Stack AI Developer and Indic NLP Researcher from Chennai, India, building Python tools, AI applications, local RAG systems and Tamil language technology.",
+    "keywords": [
+      "Krishanth G",
+      "Full-Stack AI Developer",
+      "Python Developer",
+      "Indic NLP Researcher",
+      "Tamil NLP",
+      "MuRIL",
+      "Machine Learning",
+      "RAG",
+      "SanitizAI",
+      "SkimTerms.ai",
+      "Open Source"
+    ]
+  }
+}

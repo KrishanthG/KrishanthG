@@ -1,389 +1,354 @@
-<!-- =========================================================
-     KRISHANTH G — GITHUB PROFILE
-     Full-Stack AI Developer | Python Engineer | Indic NLP
-========================================================= -->
+<!--
+KRISHANTH G — ENGINEERING DOSSIER
+Palette: ink / warm cream / signal orange
+Place this file at the root of the profile repository: KrishanthG/README.md
+Keep the portrait at: assets/krishanth-halftone.png
+-->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:020617,45:0f172a,100:0e7490&text=KRISHANTH%20G&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Systems.%20Preserving%20Knowledge.&descSize=16&descAlignY=60&animation=fadeIn" />
+<img src="assets/krishanth-halftone.png" width="340" alt="Krishanth G — black-and-cream halftone portrait" />
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=55&lines=Full-Stack+AI+Developer;Python+Engineer+%7C+Machine+Learning;Indic+NLP+Researcher;Building+AI+Systems+from+the+Ground+Up;Code+the+Future.+Decode+the+Past." alt="Animated introduction"/>
-</a>
+<sub>ENGINEERING PROFILE&nbsp;&nbsp; / &nbsp;&nbsp;CHENNAI, INDIA&nbsp;&nbsp; / &nbsp;&nbsp;2026</sub>
 
-<br/><br/>
+# KRISHANTH G
 
-<a href="https://krishanthg.github.io/">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"/>
-</a>
-<a href="https://www.linkedin.com/in/krishanth-g/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.youtube.com/@TamilTechnology-YouTube/featured">
-<img src="https://img.shields.io/badge/TAMIL%20TECHNOLOGY-DC2626?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
-<a href="https://github.com/KrishanthG">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### FULL-STACK AI DEVELOPER&nbsp; · &nbsp;INDIC NLP RESEARCHER
 
-<br/><br/>
+**I build intelligent systems from first principles — from AI research to real-world products.**
 
-<img src="https://komarev.com/ghpvc/?username=KrishanthG&style=flat-square&color=0e7490&label=PROFILE+VISITORS"/>
-
-</div>
-
----
-
-<div align="center">
-
-## I write code to build the future,
-## and train AI to decode the past.
-
-**Python Engineer · Full-Stack AI Developer · Indic NLP Researcher**
-
-Engineering intelligent systems at the intersection of artificial intelligence,
-machine learning, software architecture and language technology.
-
-[Portfolio](https://krishanthg.github.io/) ·
-[Projects](https://github.com/KrishanthG?tab=repositories) ·
-[LinkedIn](https://www.linkedin.com/in/krishanth-g/)
-
-</div>
-
----
-
-# 01 / ABOUT ME
-
-I'm **Krishanth G**, a developer and researcher passionate about building
-intelligent software systems and exploring the possibilities of AI.
-
-My work focuses on connecting theoretical computer science with practical
-engineering — from designing machine learning pipelines to developing
-full-stack applications and developer tools.
-
-### Engineering interests
-
-- **Artificial Intelligence:** LLMs, AI agents, machine learning and intelligent applications.
-- **Natural Language Processing:** Indic NLP, multilingual transformers and Tamil language technology.
-- **Software Engineering:** Python ecosystems, backend architecture, APIs and full-stack systems.
-- **Research & Development:** Model experimentation, optimization and algorithmic problem-solving.
-- **Developer Ecosystem:** Open-source software, technical education and community building.
-
-### My engineering philosophy
-
-> Understand the problem. Engineer the solution. Validate the results. Share the knowledge.
-
-I believe in building technology that solves real problems rather than simply
-experimenting with tools.
-
----
-
-# 02 / FEATURED ENGINEERING WORK
-
-<div align="center">
-
-### Selected Projects & Research
-
-*Building beyond tutorials — engineering systems with practical applications.*
-
-</div>
-
-### 🧠 Tamil Machine Reading Comprehension
-
-**Indic NLP · Transformer Models · Question Answering**
-
-An intelligent Machine Reading Comprehension system designed to understand
-Tamil-language contexts and extract answers from long-form documents.
-
-- Fine-tuned Google's MuRIL and XLM-RoBERTa-based question-answering models.
-- Implemented a 384-token sliding-window strategy.
-- Developed a Python Flask REST API.
-- Built a frontend dashboard with statistical evaluation.
-
-**Stack:** Python · PyTorch · Hugging Face · MuRIL · Flask · Transformers
-
----
-
-### ⚡ SanitizAI
-
-**Python Ecosystem · Developer Tooling**
-
-A lightweight Python developer tool focused on practical code and data
-sanitization workflows.
-
-- Zero-dependency Python tooling.
-- Designed for straightforward installation and integration.
-- Focused on developer-friendly functionality.
-
----
-
-### 📊 PyDataLab
-
-**Python · Data Engineering · Testing**
-
-A Python-based data experimentation and tooling project.
-
-- Version: v0.2.0
-- 157 automated tests.
-- 98.2% test coverage.
-- Focus on maintainability and reliability.
-
----
-
-### 🌐 LearnHub
-
-**Full-Stack Development · E-Learning**
-
-An educational platform designed to facilitate digital learning and course
-distribution.
-
-- User management.
-- Educational content distribution.
-- Dynamic course hosting.
-- Database-backed application architecture.
-
-**Stack:** PHP · MySQL · HTML · CSS
-
----
-
-### Explore More
-
-<div align="center">
-
-<a href="https://github.com/KrishanthG?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
-
-</div>
-
----
-
-# 03 / PROFESSIONAL EXPERIENCE
-
-### Navsar Engineering International
-
-**Full-Stack AI Developer Intern**
-
-Singapore · Remote · Aug 2025 – May 2026
-
-- Worked on full-stack AI development initiatives.
-- Explored integration of advanced AI models into software applications.
-- Contributed to scalable application architecture.
-- Collaborated on practical software engineering workflows.
-
----
-
-# 04 / EDUCATION & RESEARCH
-
-| Institution | Programme |
-|---|---|
-| M.N.M. Jain Engineering College | B.E. Computer Science and Engineering |
-| IIT Madras | B.S. Data Science and Applications |
-| Central Polytechnic College, Chennai | Diploma in Computer Technology |
-
-### Selected Academic Recognition
-
-- **Stanford University:** Code in Place 2026 – Experienced Student Track.
-- **IIT Madras:** Data Science Foundation Level Qualified.
-- **Research:** Tamil Machine Reading Comprehension using multilingual transformer models.
-
----
-
-# 05 / TECHNOLOGY ECOSYSTEM
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,cs,php&theme=dark"/>
-
-<br/><br/>
-
-### AI / Machine Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark"/>
+[PORTFOLIO](https://krishanthg.github.io/) &nbsp;·&nbsp;
+[LINKEDIN](https://www.linkedin.com/in/krishanth-g/) &nbsp;·&nbsp;
+[PYPI](https://pypi.org/user/Krishanth-G/) &nbsp;·&nbsp;
+[PROJECT ARCHIVE](https://github.com/KrishanthG?tab=repositories)
 
 <br/>
 
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logoColor=black"/>
-<img src="https://img.shields.io/badge/LLMs-0F172A?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white"/>
-
-<br/><br/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&theme=dark"/>
-
-<br/><br/>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=python,django,flask,nodejs&theme=dark"/>
-
-<br/><br/>
-
-### Databases & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,docker,gcp&theme=dark"/>
-
-<br/><br/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-E85D3F?style=flat-square&labelColor=171714" />
+<img src="https://img.shields.io/badge/FOCUS-AI_%2F_FULL_STACK_%2F_NLP-E8E1D2?style=flat-square&labelColor=171714&color=E8E1D2" />
 
 </div>
 
 ---
-
-# 06 / RECOGNITION & CREDENTIALS
-
-<div align="center">
-
-### Continuous Learning. Practical Engineering.
-
-**80+ Professional Credentials**
-
-Recognition and learning across technology, software development,
-artificial intelligence and computer science.
-
-<br/>
-
-<img src="https://img.shields.io/badge/GOOGLE-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/MICROSOFT-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/IBM-1261FE?style=for-the-badge&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/STANFORD-8C1515?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/IIT%20MADRAS-800000?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/HACKERRANK-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
-
-<br/><br/>
-
-[View My Professional Portfolio](https://krishanthg.github.io/)
-
-</div>
-
----
-
-# 07 / BEYOND CODE
-
-<div align="center">
-
-### Technology Meets Tamil
-
-</div>
-
-I also believe technology should be accessible to everyone.
-
-Through my content platforms, I work on bringing technical knowledge and
-Tamil heritage to a wider audience.
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="68%" valign="top">
 
-### 🎓 Tamil Technology
+<sub>CASE FILE NO. KG–2026 &nbsp; // &nbsp; PROFESSIONAL SNAPSHOT</sub>
 
-**Technology Education in Tamil**
+## Engineering intelligence at the intersection of AI and software.
 
-Making programming, AI and modern technologies easier to understand.
+I'm **Krishanth G**, a Full-Stack AI Developer and Indic NLP Researcher focused on turning complex ideas into practical software.
 
-**1.5K+ Subscribers**
+My work spans Python engineering, AI-powered products, retrieval-augmented generation, multilingual NLP and full-stack application development. I enjoy understanding systems from the inside out — then building, testing and shipping useful tools.
 
-<a href="https://www.youtube.com/@TamilTechnology-YouTube/featured">
-<img src="https://img.shields.io/badge/SUBSCRIBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
+I completed my Diploma in Computer Technology at Central Polytechnic College, Chennai, and am pursuing B.E. Computer Science and Engineering at M.N.M. Jain Engineering College alongside the IIT Madras B.S. in Data Science and Applications.
 
 </td>
-<td width="50%" align="center">
+<td width="32%" valign="middle" align="center">
 
-### 🏛️ Tamil Varalaru
+<sub>PROFILE SIGNALS</sub>
 
-**Tamil History & Heritage**
+**100+**  
+Professional credentials
 
-Exploring Tamil history, architecture, historical places and cultural heritage.
+**4K+**  
+Combined community subscribers
 
-**2.5K+ Subscribers**
+**2025–26**  
+Navsar Engineering experience
 
-<a href="https://www.youtube.com/@TamilVaralaru">
-<img src="https://img.shields.io/badge/EXPLORE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-</a>
+**AI × SOFTWARE × TAMIL**  
+Core intersection
 
 </td>
 </tr>
 </table>
 
+> **BUILD** with engineering discipline.  
+> **RESEARCH** with curiosity.  
+> **SHIP** work that solves a real problem.
+
 ---
 
-# 08 / GITHUB ANALYTICS
+## 01 &nbsp; / &nbsp; SELECTED PROJECTS
 
-<div align="center">
+<sub>PROJECT REGISTRY &nbsp; · &nbsp; SELECTED WORK FROM MY PORTFOLIO</sub>
 
-### The Engineering Activity
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KrishanthG&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=transparent&title_color=38BDF8&icon_color=14B8A6"/>
+### 01 — SANITIZAI
+**PYTHON LIBRARY · OPEN SOURCE · SECURITY**
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishanthG&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=38BDF8"/>
+A lightweight Python library and CLI that redacts personally identifiable information and masks developer credentials in prompts, logs and text before they reach external AI services.
 
-<br/><br/>
+- Pure Python implementation using the standard library.
+- Zero runtime dependencies.
+- Local processing; no network calls required.
+- Supports PII patterns and credentials from major AI and developer platforms.
+- CLI and Python API workflows.
 
-<img width="90%" src="https://streak-stats.demolab.com?user=KrishanthG&hide_border=true&theme=transparent&ring=38BDF8&fire=14B8A6&currStreakLabel=38BDF8"/>
+`PYTHON` `REGEX` `PYPI` `CLI`
+
+[GitHub repository](https://github.com/KrishanthG/SanitizAI) · [PyPI package](https://pypi.org/project/sanitizai/)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 — SKIMTERMS.AI
+**LOCAL AI · RAG · PRIVACY**
+
+An offline-first legal document assistant designed to help people understand Terms of Service and privacy policies using local retrieval-augmented generation.
+
+- Local document processing.
+- FAISS-based retrieval.
+- Ollama-powered local model workflow.
+- Privacy-oriented architecture without cloud document retention.
+
+`PYTHON` `RAG` `FAISS` `OLLAMA`
+
+[Portfolio](https://krishanthg.github.io/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 — TAMIL MACHINE READING COMPREHENSION
+**INDIC NLP · RESEARCH · QUESTION ANSWERING**
+
+A Tamil-language machine reading comprehension and extractive question-answering project using translated SQuAD data.
+
+- Experimented with multilingual transformer architectures.
+- Worked with Google's MuRIL and XLM-RoBERTa.
+- Focused on context-based answer extraction for Tamil.
+- Explored model fine-tuning and evaluation.
+
+`PYTHON` `TRANSFORMERS` `MURIL` `NLP`
+
+[Portfolio](https://krishanthg.github.io/)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 — KALVETTU AI
+**AI · TAMIL HERITAGE · KNOWLEDGE**
+
+An AI-assisted exploration concept focused on Tamil heritage and inscriptions, bringing language technology into the discovery and interpretation of cultural knowledge.
+
+`AI` `TAMIL` `HERITAGE`
+
+[Portfolio](https://krishanthg.github.io/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05 — PYDATALAB
+**PYTHON · DATA SCIENCE · EXPERIMENTATION**
+
+An interactive Python and data science experimentation workbench built to support hands-on exploration of programming and data workflows.
+
+`PYTHON` `DATA SCIENCE`
+
+[Portfolio](https://krishanthg.github.io/)
+
+</td>
+<td width="50%" valign="top">
+
+### 06 — MAKE MY QR
+**WEB · PWA · UTILITY**
+
+A lightweight, offline-ready progressive web application for generating QR codes.
+
+`JAVASCRIPT` `PWA` `WEB`
+
+[Portfolio](https://krishanthg.github.io/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 07 — LEARNHUB
+**EDTECH · FULL STACK**
+
+An e-learning platform developed in association with Central Polytechnic College, focused on making learning content accessible through a digital platform.
+
+`WEB DEVELOPMENT` `EDTECH`
+
+[Portfolio](https://krishanthg.github.io/)
+
+</td>
+<td width="50%" valign="top">
+
+### 08 — PHARMAPULSE PRO
+**JAVA · DESKTOP APPLICATION**
+
+A Java Swing pharmacy management application bringing together inventory monitoring, point-of-sale billing, receipt generation and analytics.
+
+`JAVA` `SWING` `DESKTOP`
+
+[Portfolio](https://krishanthg.github.io/)
+
+</td>
+</tr>
+</table>
+
+<div align="right">
+
+[VIEW THE COMPLETE PROJECT ARCHIVE ↗](https://krishanthg.github.io/)
 
 </div>
 
 ---
 
-# 09 / CONTRIBUTION ACTIVITY
+## 02 &nbsp; / &nbsp; PROFESSIONAL EXPERIENCE
+
+<sub>INDUSTRY RECORD &nbsp; · &nbsp; SINGAPORE / REMOTE</sub>
+
+### NAVSAR ENGINEERING INTERNATIONAL
+**Full-Stack AI Developer Intern**  
+`AUG 2025 — MAY 2026`
+
+Worked on full-stack AI development initiatives, scalable software solutions and the integration of advanced AI models into application workflows, collaborating remotely with engineering teams.
+
+`FULL-STACK AI` &nbsp; `SOFTWARE ARCHITECTURE` &nbsp; `AI INTEGRATION`
+
+---
+
+## 03 &nbsp; / &nbsp; EDUCATION
+
+<sub>ACADEMIC RECORD &nbsp; · &nbsp; CHENNAI, INDIA</sub>
+
+| Period | Institution | Programme |
+|:--|:--|:--|
+| 2026–2030 | **Indian Institute of Technology Madras** | B.S. Data Science and Applications |
+| 2026–2029 | **M.N.M. Jain Engineering College** | B.E. Computer Science and Engineering |
+| 2023–2026 | **Central Polytechnic College, Chennai** | Diploma in Computer Technology — Completed |
+| 2022–2023 | **Manuel Mony Matric Hr. Sec. School** | SSLC |
+
+### Selected learning & recognition
+
+- **Stanford University — Code in Place 2026:** Experienced Student Track.
+- **IIT Madras:** B.S. Data Science and Applications programme.
+- **Anna University:** Agentic AI workshop track.
+- **100+ professional credentials** across technology and related learning areas.
+
+[ACADEMIC & PROFESSIONAL PROFILE ↗](https://krishanthg.github.io/)
+
+---
+
+## 04 &nbsp; / &nbsp; TECHNICAL FIELD NOTES
+
+<sub>TOOLS I USE, EXPLORE AND BUILD WITH</sub>
+
+| Discipline | Technologies |
+|:--|:--|
+| **Languages** | Python, Java, C, C++, JavaScript |
+| **AI / ML** | PyTorch, TensorFlow, Hugging Face, Transformers |
+| **LLM Engineering** | RAG, Ollama, FAISS, model integration |
+| **Frontend** | HTML, CSS, React, Next.js |
+| **Backend** | Python, Node.js |
+| **Data** | MySQL, data science workflows |
+| **Systems & Tools** | Linux, Git, GitHub |
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrishanthG&bg_color=00000000&color=38BDF8&line=14B8A6&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
-
-<br/><br/>
-
-### Contribution Snake
-
-<img width="100%" src="https://raw.githubusercontent.com/KrishanthG/KrishanthG/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,nextjs,nodejs,mysql,pytorch,tensorflow,git,github,linux&theme=dark" alt="Technology icons" />
 
 </div>
 
 ---
 
-# 10 / CONNECT & COLLABORATE
+## 05 &nbsp; / &nbsp; RESEARCH & COMMUNITY
+
+<sub>KNOWLEDGE SHARED IS KNOWLEDGE MULTIPLIED</sub>
+
+I work at the intersection of technology education and Tamil heritage.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### TAMIL TECHNOLOGY
+**Technology education in Tamil**
+
+Making programming, AI and modern technology easier to understand through Tamil-language educational content.
+
+[VISIT CHANNEL ↗](https://www.youtube.com/@TamilTechnology-YouTube/featured)
+
+</td>
+<td width="50%" valign="top">
+
+### TAMIL VARALARU
+**Tamil history & heritage**
+
+Exploring Tamil history, heritage sites, architecture and cultural knowledge through video storytelling.
+
+[DISCOVER THROUGH MY PORTFOLIO ↗](https://krishanthg.github.io/)
+
+</td>
+</tr>
+</table>
+
+**Community reach:** 4K+ combined subscribers across the two channels, as presented on my portfolio.
+
+---
+
+## 06 &nbsp; / &nbsp; GITHUB ACTIVITY
+
+<sub>PUBLIC CONTRIBUTION RECORD &nbsp; · &nbsp; LIVE DATA FROM GITHUB</sub>
 
 <div align="center">
 
-## Let's Engineer Something Meaningful.
+<img src="https://github-readme-stats.vercel.app/api?username=KrishanthG&show_icons=true&hide_border=true&bg_color=0D0D0B&title_color=F0E9D8&text_color=C9C1B1&icon_color=E85D3F&rank_icon=github" height="165" alt="GitHub statistics" />
 
-I'm interested in collaborating on:
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishanthG&layout=compact&hide_border=true&bg_color=0D0D0B&title_color=F0E9D8&text_color=C9C1B1" height="165" alt="Most used languages" />
 
-**AI Research · Open Source · Python Ecosystem · Indic NLP · Full-Stack Applications**
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=KrishanthG&hide_border=true&background=0D0D0B&ring=E85D3F&fire=E85D3F&currStreakLabel=F0E9D8&sideLabels=C9C1B1&currStreakNum=F0E9D8&sideNums=F0E9D8&dates=888477" width="80%" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KrishanthG&bg_color=0D0D0B&color=F0E9D8&line=E85D3F&point=F0E9D8&area=true&hide_border=true&custom_title=CONTRIBUTION%20TRACE" width="100%" alt="GitHub contribution graph" />
+
+</div>
+
+---
+
+## 07 &nbsp; / &nbsp; CONTACT & COLLABORATION
+
+<sub>OPEN CHANNELS &nbsp; · &nbsp; IDEAS / RESEARCH / ENGINEERING</sub>
+
+### Have a problem worth engineering?
+
+I'm interested in meaningful work across AI applications, Python tooling, Indic NLP, open-source development and full-stack products.
+
+<div align="center">
+
+**KRISHANTH G**  
+Full-Stack AI Developer & Indic NLP Researcher
 
 <br/>
 
-<a href="https://krishanthg.github.io/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"/>
-</a>
-
-<a href="https://www.linkedin.com/in/krishanth-g/">
-<img src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/KrishanthG">
-<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-### Code the Future. Decode the Past.
-
-*Learn. Engineer. Experiment. Innovate.*
+[PORTFOLIO](https://krishanthg.github.io/) &nbsp;·&nbsp;
+[LINKEDIN](https://www.linkedin.com/in/krishanth-g/) &nbsp;·&nbsp;
+[GITHUB](https://github.com/KrishanthG) &nbsp;·&nbsp;
+[PYPI](https://pypi.org/user/Krishanth-G/)
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:020617,50:0f172a,100:0e7490"/>
+<sub>CASE CLOSED? NOT YET. &nbsp; THE NEXT BUILD STARTS HERE.</sub>
+
+### BUILD WITH INTENT. VERIFY WITH EVIDENCE. SHIP WITH PURPOSE.
 
 </div>
+

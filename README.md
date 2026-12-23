@@ -1,4 +1,3 @@
-```markdown
 <!-- =========================================================
      KRISHANTH G — GITHUB PROFILE
      Full-Stack AI Developer | Python Engineer | Indic NLP
@@ -388,4 +387,3 @@ I'm interested in collaborating on:
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:020617,50:0f172a,100:0e7490"/>
 
 </div>
-```
